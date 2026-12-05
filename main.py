@@ -204,7 +204,7 @@ def steam(x0, y_top, y_bot, phase, alpha):
         y = y_bot + (y_top - y_bot) * t
         x = x0 + 14 * math.sin(t * 5.0 + phase) * (1 - t * 0.4)
         r = 10 + 26 * t
-        soft_disc(x, y, r, (255, 255, 255), alpha * (1 - t) * 0.16)
+        soft_disc(x, y, r, (255, 255, 255), alpha * (1 - t) * 0.24)
 
 
 # 5x7 bitmap font for the caption (letters used only).
